@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍟 McDo Online Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="logs.png" alt="McDonald's Logo" class="logo">
+      <h1>🍔 McDo Online Ordering</h1>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu-section">
+      <h2>Our Menu</h2>
+      <div id="menu"></div>
+    </section>
+
+    <aside id="cart-section">
+      <h2>Your Cart</h2>
+      <ul id="cart"></ul>
+      <p id="total">Total: ₱0.00</p>
+
+      <!-- 🧾 Payment Method Section -->
+      <div id="payment-section">
+        <h3>Choose Payment Method:</h3>
+        <label>
+          <input type="radio" name="payment" value="cash" checked>
+          💵 Cash on Delivery
+        </label><br>
+        <label>
+          <input type="radio" name="payment" value="card">
+          💳 Credit / Debit Card
+        </label>
+
+        <!-- Card details (hidden by default) -->
+        <div id="card-details" class="hidden">
+          <label>Card Number:</label>
+          <input type="text" id="cardNumber" maxlength="16" placeholder="Enter 16-digit card number"><br>
+          <label>Expiry Date:</label>
+          <input type="month" id="expiryDate"><br>
+          <label>CVV:</label>
+          <input type="password" id="cvv" maxlength="3" placeholder="123">
+        </div>
+      </div>
+
+      <button id="placeOrderBtn">Place Order</button>
+    </aside>
+
+    <section id="order-section" class="hidden">
+      <h2>Order Summary</h2>
+      <p id="order-status">Order placed! Status: <strong>Pending</strong></p>
+      <button id="trackBtn">Track Order</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 McDonald’s Online Ordering </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<main>
+  <section id="mission-vision-section">
+    <h2>Our Mission & Vision</h2>
+    <div class="mission">
+      <h3>Mission</h3>
+      <p>To be our customers' favorite place and way to eat and drink by providing delicious food, quality service, and a welcoming atmosphere.</p>
+    </div>
+    <div class="vision">
+      <h3>Vision</h3>
+      <p>To move with velocity to drive profitable growth and become an even better McDonald's serving more customers delicious food each day around the world.</p>
+    </div>
+  </section>
+
+</main>
